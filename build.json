@@ -1,14 +1,14 @@
 {
  "about": "What this build of the Patravana website is. Public and machine-readable: no paths, credentials or private details.",
  "schema": "patravana.build/1",
- "buildId": "f77ca7af2715-c57",
+ "buildId": "499250b4509f-c57",
  "mode": "production",
- "sourceRevision": "f77ca7af2715",
+ "sourceRevision": "499250b4509f",
  "contentRevision": 57,
  "contentHash": "ab307a46d7649e4d0f166befb3498aae718c0682e50cf7de41f618b70646f6fe",
  "contentSchema": "patravana.content/1",
  "registryVersion": "48bc91ba01ae",
- "builtAt": "2026-11-28T08:38:52.240Z",
+ "builtAt": "2026-12-07T06:22:42.481Z",
  "liveUrl": "https://script.google.com/macros/s/AKfycbzUB0wwKaD7KskTFDWAxMB_kcaBExYeVBPkADWCVvrliZ0Tt8rdQpBARE51c_UGg0Pj/exec",
  "newerThanContent": [
   "cookie.policy",
@@ -16,7 +16,7 @@
   "cookie.settings"
  ],
  "pages": {
-  "index.html": "c3a1d8032496dfddb2c7b695a1feecd2e7306fcbf224b0da76d9de79d89e46e2",
-  "th.html": "1f2bec97326efc2e06e748bb5b67f5a23b99f7801ba4a859ec68608c71345457"
+  "index.html": "7fec063302c0a84f1519812ff1c9eb262bb898987a75c0396c52452ac79d352b",
+  "th.html": "35469aa8db5f4f9f1fc2644853443d3a3857c1dfe95d2ff5ec5fa1dde60e61a1"
  }
 }

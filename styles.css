@@ -1262,8 +1262,10 @@ html[lang="th"] .halfcap thead th { letter-spacing: 0; text-transform: none; fon
    it crosses the hills; the words lower down (the line under the heading, the buttons, the slide control, the facts)
    stay ivory over the dark ground. Chosen by measuring the film behind each piece of text through its whole length
    (_qa/hero-contrast.mjs). The header only follows while it is transparent, at the very top of the page. */
-.hero__h1::before { content: ""; position: absolute; z-index: -1; inset: -16% -5% -8% -4%; pointer-events: none;
-  background: rgba(244,240,231,.3); border-radius: 45%; filter: blur(clamp(22px, 3.6vw, 56px));
+/* the mist is a gradient that has faded to nothing before it reaches its own box (user, 7 December 2026: a hard edge in
+   the white highlight). It used to be a blurred shape, and Safari on iPhone and iPad cut that blur off at the box. */
+.hero__h1::before { content: ""; position: absolute; z-index: -1; inset: -34% -16% -26% -14%; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(244,240,231,.32) 0%, rgba(244,240,231,.3) 30%, rgba(244,240,231,.24) 48%, rgba(244,240,231,.15) 64%, rgba(244,240,231,.07) 79%, rgba(244,240,231,.02) 91%, rgba(244,240,231,0) 100%);
   opacity: 0; transition: opacity .9s ease; }
 [data-tone="light"] .hero__h1::before { opacity: 1; }
 [data-tone="light"] .hero__h1 { color: var(--deep); text-shadow: 0 0 .28em rgba(244,240,231,.32); }
