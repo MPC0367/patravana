@@ -1105,6 +1105,12 @@ html[lang="th"] .petsec__kitk { letter-spacing: 0; }
 .petsec__points h3 { font-family: var(--f-display); font-weight: 500; font-size: 1.12rem; letter-spacing: -.015em; color: var(--charcoal); }
 html[lang="th"] .petsec__points h3 { letter-spacing: 0; }
 .petsec__points p { max-width: 36ch; color: var(--muted); font-size: .92rem; }
+/* on a very wide screen (user, 9 December 2026) the pet photographs and the three points under them stay together under
+   the corgi on the right, each photograph over its own text, instead of spreading thin across the whole page */
+@media (min-width: 105em) {
+  .petsec__kit, .petsec__points { grid-column: 2; }
+  .petsec__kitimg { width: 100%; }
+}
 .petsec__details { grid-column: 1 / -1; border: 1px solid var(--line); border-radius: 18px; background: var(--ivory); scroll-margin-top: 5.5rem; }
 .petsec__details summary, .faq__item summary { cursor: pointer; list-style: none; }
 .petsec__details summary::-webkit-details-marker, .faq__item summary::-webkit-details-marker { display: none; }
